@@ -1,0 +1,112 @@
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 15px 20px;
+    background-color: #f8f9fa;
+    box-sizing: border-box;
+    border-radius:4px;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+    background: linear-gradient(
+        270deg,
+        red, orange, yellow, green, blue, indigo, violet
+    );
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbowWave 5s ease infinite, myAnime 2s infinite alternate;
+}
+
+@keyframes myAnime {
+    0% {}
+    100% { transform: translateY(-5px); }
+}
+
+@keyframes rainbowWave {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+.logo-react {
+  height: 40px;
+  width: auto;
+  background-color: transparent;
+  object-fit: contain;
+  display: block;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.logo-react:hover {
+  filter: drop-shadow(0 0 3em #61dafbff) drop-shadow(0 0 5em #61dafb99);
+  transform: scale(1.05);
+}
+
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo-react {
+    animation: logo-spin infinite 2s linear;
+  }
+}
+
+
+
+.toggle-btn {
+      background-color: #007bff;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 300ms, color 300ms;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.toggle-btn:hover {
+    transform:scale(1.05);
+    color: white;
+}
+
+
+body.dark-mode
+{
+    background-color: #333;
+    color: white;
+}
+
+body.dark-mode .navbar-container  {
+    background-color: #444;
+    border:1px solid #555;
+}
+
+
+body.dark-mode .heading{
+    color:white;
+    font-size:28px;
+    font-weight:600;
+}
